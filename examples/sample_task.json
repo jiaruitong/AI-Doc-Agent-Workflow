@@ -1,0 +1,10 @@
+{
+  "task_type": "rewrite_and_validate",
+  "goal": "将输入材料改写成更自然的本科生项目说明，同时保留专业术语和核心逻辑。",
+  "output_format": "markdown",
+  "constraints": [
+    "保留 Agent、Prompt、Token、Word、Excel、OCR 等术语",
+    "语句通顺，避免过度模板化",
+    "输出时给出校验结果"
+  ]
+}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-doc-agent-workflow"
+version = "0.1.0"
+description = "A student-friendly multi-agent workflow for document processing and task automation."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "jrt" }]
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+doc-agent = "doc_agent_workflow.cli:main"
